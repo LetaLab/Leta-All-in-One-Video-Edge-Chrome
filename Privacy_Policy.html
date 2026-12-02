@@ -14,11 +14,13 @@
 
     <p>
     Leta All-in-One Video is a browser extension for Chrome, Edge, Brave, and other
-    Chromium-based browsers that bundles four video helpers in one popup: it sets your preferred
+    Chromium-based browsers, and for Firefox on both desktop and Android, that bundles four
+    video helpers in one popup: it sets your preferred
     YouTube video quality, sets a default playback speed on YouTube, finds black bars around a
     playing video and crops, zooms, or stretches the picture to fill its own box, and closes
     YouTube's "Continue watching?" prompt so playback carries on. Each helper has its own switch
-    and all four are off until you turn them on.
+    and all four are off until you turn them on. The Chromium and Firefox builds do the same
+    things and are covered by this one policy.
     </p>
 
     <h2>Summary</h2>
@@ -54,7 +56,9 @@
     <p>
     When this extension updates Leta Go UltraWide or Leta Change YouTube Quality, the older
     extension's saved settings are read once from the same local storage, converted to the
-    values above, and then removed. This happens on your device only, and only once.
+    values above, and then removed. This happens on your device only, and only once. It
+    applies to the Chromium build only: the Firefox build is a separate listing, so there
+    is nothing to carry over.
     </p>
 
     <h2>What the extension accesses on every page, and why</h2>
@@ -136,7 +140,9 @@
     Continue. It does not separately request the broader <code>host_permissions</code> grant -
     the content scripts' own site lists already cover what is needed. Nothing else is requested:
     no <code>tabs</code>, no <code>activeTab</code>, no <code>cookies</code>, no
-    <code>scripting</code>, no <code>webRequest</code>.
+    <code>scripting</code>, no <code>webRequest</code>. The Firefox build also declares to
+    Firefox, through the <code>data_collection_permissions</code> key of its manifest, that it
+    collects no data at all (<code>none</code>).
     </p>
 
     <h2>Security</h2>
