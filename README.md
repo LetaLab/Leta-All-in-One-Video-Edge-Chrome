@@ -2,7 +2,7 @@
 
 <p align="left">
 <!-- SIZE IMAGE 128 PIXELS - REPLACE THE PLACEHOLDER BELOW WITH THE REAL OG IMAGE URL (GitHub user-attachments) -->
-<img src="ADD-OG-IMAGE-URL-HERE" alt="OG" width="15%">
+<img src="https://github.com/user-attachments/assets/e8b90401-b71f-428f-8fa5-51a851291adb" alt="OG" width="15%">
 </p>
 
 ---
@@ -67,7 +67,8 @@ Brave and other Chromium-based browsers can use the Chrome Web Store link above 
 
 | Quality | Speed | UltraWide | Continue |
 |---|---|---|---|
-| <a href="ADD-SCREENSHOT-URL-HERE"><img width="100%" alt="Quality tab" src="ADD-SCREENSHOT-URL-HERE" /></a> | <a href="ADD-SCREENSHOT-URL-HERE"><img width="100%" alt="Speed tab" src="ADD-SCREENSHOT-URL-HERE" /></a> | <a href="ADD-SCREENSHOT-URL-HERE"><img width="100%" alt="UltraWide tab" src="ADD-SCREENSHOT-URL-HERE" /></a> | <a href="ADD-SCREENSHOT-URL-HERE"><img width="100%" alt="Continue tab" src="ADD-SCREENSHOT-URL-HERE" /></a> |
+| <a href="https://github.com/user-attachments/assets/f499b7e4-22f9-4680-9c9f-44973a9ca964"><img width="100%" alt="Quality tab" src="https://github.com/user-attachments/assets/f499b7e4-22f9-4680-9c9f-44973a9ca964" /></a> | <a href="https://github.com/user-attachments/assets/ad458c1b-b770-4bf3-b43e-ff8415a76016"><img width="100%" alt="Speed tab" src="https://github.com/user-attachments/assets/ad458c1b-b770-4bf3-b43e-ff8415a76016" /></a> | <a href="https://github.com/user-attachments/assets/91994986-bfc4-40dd-b87d-8e88cacbcb7e"><img width="100%" alt="UltraWide tab" src="https://github.com/user-attachments/assets/91994986-bfc4-40dd-b87d-8e88cacbcb7e" /></a> | <a href="https://github.com/user-attachments/assets/ea3b7305-431e-4361-926c-d27dffc2a4d0"><img width="100%" alt="Continue tab" src="https://github.com/user-attachments/assets/ea3b7305-431e-4361-926c-d27dffc2a4d0" /></a> |
+
 
 ## Features
 
@@ -88,12 +89,12 @@ Chrome runs a content script in an isolated JavaScript world: it can read and ch
 
 ```text
 popup (you change a setting)
-  -> chrome.storage.local             one object, four features
-       -> content-ultrawide.js        every page: finds the video, crops it (UltraWide)
-       -> content-youtube.js          YouTube only: reads the settings, sends them on
-            -> content-youtube-main.js   YouTube only: sets quality and speed through the
-                                         player, closes the "Continue watching?" prompt
-       -> background.js               keeps the toolbar icon in color or monochrome
+  -> chrome.storage.local                  one object, four features
+       -> content-ultrawide.js             every page: finds the video, crops it (UltraWide)
+       -> content-youtube.js               YouTube only: reads the settings, sends them on
+            -> content-youtube-main.js        YouTube only: sets quality and speed through the
+                                              player, closes the "Continue watching?" prompt
+       -> background.js                    keeps the toolbar icon in color or monochrome
 ```
 
 The UltraWide script does next to nothing while its switch is off: one storage read and one change listener, no timers, no observers, no canvas. Auto detect only scans while a video is actually playing. The Continue feature only listens for your clicks and key presses while it is switched on.
